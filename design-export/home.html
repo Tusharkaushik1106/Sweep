@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              colors: {
+                "primary": "#c9b59c",
+                "background-light": "#f7f7f6",
+                "background-dark": "#1c1916",
+              },
+              fontFamily: {
+                "display": ["Inter", "sans-serif"]
+              },
+              borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+            },
+          },
+        }
+    </script>
+<title>Sweep - Revisit Your Gallery</title>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 min-h-screen">
+<div class="relative flex h-auto min-h-screen w-full flex-col bg-background-light dark:bg-background-dark group/design-root overflow-x-hidden">
+<!-- Top Navigation -->
+<div class="flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between">
+<div class="text-slate-900 dark:text-slate-100 flex size-12 shrink-0 items-center">
+<span class="material-symbols-outlined text-[24px]">menu</span>
+</div>
+<h2 class="text-slate-900 dark:text-slate-100 text-xl font-bold leading-tight tracking-[-0.015em] flex-1 text-center font-display">Sweep</h2>
+<div class="flex w-12 items-center justify-end">
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 w-10 bg-primary/10 text-slate-900 dark:text-slate-100 p-0">
+<span class="material-symbols-outlined text-[24px]">account_circle</span>
+</button>
+</div>
+</div>
+<!-- Hero Section -->
+<div class="@container px-4 py-6">
+<div class="@[480px]:px-0">
+<div class="relative w-full aspect-[4/5] md:aspect-video bg-center bg-no-repeat bg-cover flex flex-col justify-end overflow-hidden bg-primary/20 rounded-xl shadow-sm" data-alt="A warm sunset through a field of flowers" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAQx4r-Ka4WobjXZmUKRL_fP5M7wJ552erkpfNO4NQHwHifu-r19e-WwKNfATMUZJPdD1KehqTES8vF7SHmDEvUVtdTTLhVliM2cLnjGmyfyb807USpPZSG_92bj436KLz2hD9vT2-12gQL9aU39XMWtCRIV5wdogeqP4ZHdTTzaF-on2tqgYCMjvs7Rhg2CurKL4YKJQ7ErpK13sbDEaBAAVwWRXHC1MOQMxv91N9bVz6K9P_mxtSCKsVHqVMN9bf-dw1q0eiQTlM");'>
+<div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent"></div>
+<div class="relative p-6">
+<span class="text-white/80 text-xs font-medium uppercase tracking-widest mb-2 block">Featured Memory</span>
+<h3 class="text-white text-2xl font-bold leading-tight">Last Summer in Tuscany</h3>
+</div>
+</div>
+</div>
+</div>
+<!-- Main Content -->
+<div class="px-6 py-4 flex flex-col items-center">
+<h1 class="text-slate-900 dark:text-slate-100 tracking-tight text-[32px] font-bold leading-tight text-center pb-2">Revisit your gallery</h1>
+<p class="text-slate-600 dark:text-slate-400 text-base font-normal leading-relaxed pb-8 text-center max-w-sm">
+                Take a moment to journey through your most cherished memories and rediscovered stories.
+            </p>
+<!-- Primary Action -->
+<button class="w-full max-w-sm bg-primary hover:bg-primary/90 text-white font-bold py-4 px-8 rounded-xl transition-all shadow-md flex items-center justify-center gap-2 mb-12">
+<span class="material-symbols-outlined">auto_stories</span>
+                Start Journey
+            </button>
+<!-- Secondary Grid -->
+<div class="grid grid-cols-1 gap-4 w-full max-w-sm">
+<div class="flex items-center gap-4 p-4 rounded-xl bg-white dark:bg-slate-800 border border-primary/10 shadow-sm cursor-pointer hover:bg-primary/5 transition-colors">
+<div class="flex size-12 items-center justify-center rounded-lg bg-primary/20 text-primary">
+<span class="material-symbols-outlined">shuffle</span>
+</div>
+<div class="flex flex-col">
+<p class="text-slate-900 dark:text-slate-100 font-semibold text-base">Random Memories</p>
+<p class="text-slate-500 dark:text-slate-400 text-sm">A surprise trip down memory lane</p>
+</div>
+</div>
+<div class="flex items-center gap-4 p-4 rounded-xl bg-white dark:bg-slate-800 border border-primary/10 shadow-sm cursor-pointer hover:bg-primary/5 transition-colors">
+<div class="flex size-12 items-center justify-center rounded-lg bg-primary/20 text-primary">
+<span class="material-symbols-outlined">folder_open</span>
+</div>
+<div class="flex flex-col">
+<p class="text-slate-900 dark:text-slate-100 font-semibold text-base">Browse by Folder</p>
+<p class="text-slate-500 dark:text-slate-400 text-sm">Organized by your moments</p>
+</div>
+</div>
+<div class="flex items-center gap-4 p-4 rounded-xl bg-white dark:bg-slate-800 border border-primary/10 shadow-sm cursor-pointer hover:bg-primary/5 transition-colors">
+<div class="flex size-12 items-center justify-center rounded-lg bg-primary/20 text-primary">
+<span class="material-symbols-outlined">favorite</span>
+</div>
+<div class="flex flex-col">
+<p class="text-slate-900 dark:text-slate-100 font-semibold text-base">Favorites</p>
+<p class="text-slate-500 dark:text-slate-400 text-sm">The photos you love most</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Spacer for nav -->
+<div class="h-24"></div>
+<!-- Bottom Navigation Bar -->
+<div class="fixed bottom-0 left-0 right-0 z-50">
+<div class="flex gap-2 border-t border-primary/10 bg-background-light/95 dark:bg-background-dark/95 backdrop-blur-md px-4 pb-6 pt-3">
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-primary" href="#">
+<div class="flex h-8 items-center justify-center">
+<span class="material-symbols-outlined text-[28px] fill-[1]">home</span>
+</div>
+<p class="text-xs font-semibold leading-normal tracking-[0.015em]">Home</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-slate-500 dark:text-slate-400" href="#">
+<div class="flex h-8 items-center justify-center">
+<span class="material-symbols-outlined text-[28px]">explore</span>
+</div>
+<p class="text-xs font-medium leading-normal tracking-[0.015em]">Discover</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-slate-500 dark:text-slate-400" href="#">
+<div class="flex h-8 items-center justify-center">
+<span class="material-symbols-outlined text-[28px]">photo_library</span>
+</div>
+<p class="text-xs font-medium leading-normal tracking-[0.015em]">Library</p>
+</a>
+</div>
+</div>
+</div>
+</body></html>
